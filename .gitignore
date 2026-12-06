@@ -88,3 +88,7 @@ artifacts/
 
 # Scala CLI / IDE build output
 .scala-build/
+
+# ---- Keys / certs (security sweep) ----
+*.pem
+*.key
